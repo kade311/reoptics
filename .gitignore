@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.localdb/
+.wrangler/
+.env
+.env.*
+!.env.example
+
+# Snimci ekrana
+slike/
